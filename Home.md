@@ -11,6 +11,7 @@ page_사대부고1
 
 * [위키피디아 정보](https://ko.wikipedia.org/wiki/%EC%A0%95%EB%B3%B4)
 * [SW 교육 포탈 EBS 이솦](https://www.ebssw.kr/)
+* [돼지갈비](https://namu.wiki/w/%EB%8F%BC%EC%A7%80%EA%B0%88%EB%B9%84)
 
 # 수업 자료들
 
